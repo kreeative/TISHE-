@@ -481,12 +481,19 @@
             "180%",
             "250%"
           ]
+        },
+        {
+          "name": "Texture",
+          "values": [
+            "Kinky",
+            "Pixie"
+          ]
         }
       ],
       "variants": [
         {
           "id": "gid://shopify/ProductVariant/47996673392805",
-          "title": "18\" / 250%",
+          "title": "18\" / 250% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "319.00",
@@ -501,12 +508,16 @@
             {
               "name": "Density",
               "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673425573",
-          "title": "20\" / 180%",
+          "title": "20\" / 180% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "329.00",
@@ -521,12 +532,16 @@
             {
               "name": "Density",
               "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673458341",
-          "title": "20\" / 250%",
+          "title": "20\" / 250% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "359.00",
@@ -541,12 +556,16 @@
             {
               "name": "Density",
               "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673491109",
-          "title": "22\" / 180%",
+          "title": "22\" / 180% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "369.00",
@@ -561,12 +580,16 @@
             {
               "name": "Density",
               "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673523877",
-          "title": "22\" / 250%",
+          "title": "22\" / 250% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "409.00",
@@ -581,12 +604,16 @@
             {
               "name": "Density",
               "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673556645",
-          "title": "24\" / 180%",
+          "title": "24\" / 180% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "419.00",
@@ -601,12 +628,16 @@
             {
               "name": "Density",
               "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673589413",
-          "title": "24\" / 250%",
+          "title": "24\" / 250% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "449.00",
@@ -621,12 +652,16 @@
             {
               "name": "Density",
               "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
             }
           ]
         },
         {
           "id": "gid://shopify/ProductVariant/47996673622181",
-          "title": "30\" / 180%",
+          "title": "30\" / 180% / Kinky",
           "availableForSale": true,
           "price": {
             "USD": "499.00",
@@ -641,6 +676,202 @@
             {
               "name": "Density",
               "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Kinky"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-18-250",
+          "title": "18\" / 250% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "319.00",
+            "CAD": "447.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "18\""
+            },
+            {
+              "name": "Density",
+              "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-20-180",
+          "title": "20\" / 180% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "329.00",
+            "CAD": "461.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "20\""
+            },
+            {
+              "name": "Density",
+              "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-20-250",
+          "title": "20\" / 250% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "359.00",
+            "CAD": "503.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "20\""
+            },
+            {
+              "name": "Density",
+              "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-22-180",
+          "title": "22\" / 180% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "369.00",
+            "CAD": "517.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "22\""
+            },
+            {
+              "name": "Density",
+              "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-22-250",
+          "title": "22\" / 250% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "409.00",
+            "CAD": "573.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "22\""
+            },
+            {
+              "name": "Density",
+              "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-24-180",
+          "title": "24\" / 180% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "419.00",
+            "CAD": "587.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "24\""
+            },
+            {
+              "name": "Density",
+              "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-24-250",
+          "title": "24\" / 250% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "449.00",
+            "CAD": "629.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "24\""
+            },
+            {
+              "name": "Density",
+              "value": "250%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
+            }
+          ]
+        },
+        {
+          "id": "tis-variant-kinky-curly-pixie-30-180",
+          "title": "30\" / 180% / Pixie",
+          "availableForSale": true,
+          "price": {
+            "USD": "499.00",
+            "CAD": "699.00"
+          },
+          "compareAtPrice": null,
+          "selectedOptions": [
+            {
+              "name": "Length",
+              "value": "30\""
+            },
+            {
+              "name": "Density",
+              "value": "180%"
+            },
+            {
+              "name": "Texture",
+              "value": "Pixie"
             }
           ]
         }

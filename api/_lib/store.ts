@@ -379,6 +379,30 @@ const CHANGES: { id: string; run: (doc: StoreDoc) => void }[] = [
       }
     },
   },
+  {
+    // the Kinky Curly half wig in two textures, Kinky and Pixie, at the same prices: every
+    // length and density gets a Pixie twin, and the existing variants (same ids) become Kinky
+    id: 'kinky-curly-texture-pixie',
+    run: (doc) => {
+      for (const p of doc.products) {
+        if (p.handle !== 'the-kinky-curly-sukundu-half-wig') continue
+        if (p.options.some((o) => o.name === 'Texture')) continue
+        const kinky = p.variants.map((v) => ({
+          ...v,
+          title: `${v.title} / Kinky`,
+          selectedOptions: [...v.selectedOptions, { name: 'Texture', value: 'Kinky' }],
+        }))
+        const pixie = p.variants.map((v) => ({
+          ...v,
+          id: `tis-variant-kinky-curly-pixie-${v.selectedOptions.map((o) => o.value.replace(/[^0-9a-z]/gi, '')).join('-')}`,
+          title: `${v.title} / Pixie`,
+          selectedOptions: [...v.selectedOptions, { name: 'Texture', value: 'Pixie' }],
+        }))
+        p.variants = [...kinky, ...pixie]
+        p.options = [...p.options, { name: 'Texture', values: ['Kinky', 'Pixie'] }]
+      }
+    },
+  },
 ]
 
 async function addFromCode(doc: StoreDoc, saved: boolean): Promise<StoreDoc> {

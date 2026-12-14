@@ -24,7 +24,11 @@ function normalizeTitle(s: string): string {
 export function findVariantByTitle(variants: ProductVariant[], title: string | null | undefined): ProductVariant | undefined {
   if (!title) return undefined
   const wanted = normalizeTitle(title)
-  return variants.find((v) => normalizeTitle(v.title) === wanted)
+  // a link made before an option was added ("20" / 250%") still finds its variant ("20" / 250% / Kinky")
+  return (
+    variants.find((v) => normalizeTitle(v.title) === wanted) ??
+    variants.find((v) => normalizeTitle(v.title).startsWith(`${wanted} / `))
+  )
 }
 
 export function selectionOf(variant: ProductVariant): Record<string, string> {
