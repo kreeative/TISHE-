@@ -403,6 +403,20 @@ const CHANGES: { id: string; run: (doc: StoreDoc) => void }[] = [
       }
     },
   },
+  {
+    // the 18" Pixie costs US$118 from the supplier, US$39 more than the 18" Kinky (US$79):
+    // same margin as the Kinky, so US$319 + 39 = US$359 (CA$503), shipping included
+    id: 'kinky-curly-pixie-18-price',
+    run: (doc) => {
+      for (const p of doc.products) {
+        if (p.handle !== 'the-kinky-curly-sukundu-half-wig') continue
+        for (const v of p.variants) {
+          const is = (name: string, value: string) => v.selectedOptions.some((o) => o.name === name && o.value === value)
+          if (is('Texture', 'Pixie') && is('Length', '18"')) v.price = { USD: '359.00', CAD: '503.00' }
+        }
+      }
+    },
+  },
 ]
 
 async function addFromCode(doc: StoreDoc, saved: boolean): Promise<StoreDoc> {
