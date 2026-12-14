@@ -417,6 +417,51 @@ const CHANGES: { id: string; run: (doc: StoreDoc) => void }[] = [
       }
     },
   },
+  {
+    // the supplier's Pixie comes in 250% only, at 18" (US$118), 22" (US$144), 24" (US$175) and
+    // 26" (US$204). Priced like the 18": the Kinky price of the same length plus the cost
+    // difference (Kinky 250% costs US$113 at 22", US$133 at 24"). 26" has no Kinky: the 24"
+    // margin plus US$20, as each 2" step adds. The other Pixie lengths and 180% are closed.
+    id: 'kinky-curly-pixie-22-24-26',
+    run: (doc) => {
+      const prices: Record<string, { USD: string; CAD: string }> = {
+        '18"': { USD: '359.00', CAD: '503.00' },
+        '22"': { USD: '439.00', CAD: '615.00' },
+        '24"': { USD: '489.00', CAD: '685.00' },
+        '26"': { USD: '539.00', CAD: '755.00' },
+      }
+      for (const p of doc.products) {
+        if (p.handle !== 'the-kinky-curly-sukundu-half-wig') continue
+        const value = (v: (typeof p.variants)[number], name: string) => v.selectedOptions.find((o) => o.name === name)?.value
+        if (!p.variants.some((v) => value(v, 'Texture') === 'Pixie' && value(v, 'Length') === '26"')) {
+          p.variants.push({
+            id: 'tis-variant-kinky-curly-pixie-26-250',
+            title: '26" / 250% / Pixie',
+            availableForSale: true,
+            price: prices['26"'],
+            compareAtPrice: null,
+            selectedOptions: [
+              { name: 'Length', value: '26"' },
+              { name: 'Density', value: '250%' },
+              { name: 'Texture', value: 'Pixie' },
+            ],
+          })
+        }
+        for (const v of p.variants) {
+          if (value(v, 'Texture') !== 'Pixie') continue
+          const price = value(v, 'Density') === '250%' ? prices[value(v, 'Length') ?? ''] : undefined
+          if (price) v.price = price
+          v.availableForSale = Boolean(price)
+        }
+        const inches = (s: string) => parseInt(s, 10) || 0
+        const texture = (v: (typeof p.variants)[number]) => (value(v, 'Texture') === 'Pixie' ? 1 : 0)
+        p.variants.sort((a, b) => texture(a) - texture(b) || inches(a.title) - inches(b.title))
+        for (const o of p.options) {
+          if (o.name === 'Length' && !o.values.includes('26"')) o.values = [...o.values, '26"'].sort((a, b) => inches(a) - inches(b))
+        }
+      }
+    },
+  },
 ]
 
 async function addFromCode(doc: StoreDoc, saved: boolean): Promise<StoreDoc> {
